@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Luma | AI Content Studio</title>
+
+  <meta
+    name="description"
+    content="Create, edit, save and export AI-powered content with Luma."
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================
+       AUTHENTICATION
+  ========================================== -->
+
+  <section class="auth-shell" id="auth-shell">
+
+    <!-- LEFT SIDE -->
+
+    <div class="auth-visual">
+
+      <button
+        class="auth-brand"
+        type="button"
+        aria-label="Luma home"
+      >
+        <span class="brand-mark">L</span>
+
+        <span>
+          <strong>Luma</strong>
+          <small>AI Content Studio</small>
+        </span>
+      </button>
+
+
+      <div class="auth-copy">
+
+        <p class="eyebrow">
+          WRITE WITH CLARITY
+        </p>
+
+        <h1>
+          Ideas are easy.
+          <br>
+          <span>Shaping them is Luma.</span>
+        </h1>
+
+        <p>
+          Create polished posts, emails, captions,
+          product copy and blog content in one
+          focused workspace.
+        </p>
+
+
+        <div class="feature-row">
+
+          <span>✦</span>
+
+          <div>
+            <strong>AI-powered drafts</strong>
+
+            <small>
+              Choose the format, tone and length.
+            </small>
+          </div>
+
+        </div>
+
+
+        <div class="feature-row">
+
+          <span>♡</span>
+
+          <div>
+            <strong>Your private library</strong>
+
+            <small>
+              History and saved drafts stay
+              with your account.
+            </small>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="auth-orb orb-one"></div>
+      <div class="auth-orb orb-two"></div>
+
+    </div>
+
+
+    <!-- AUTH FORM -->
+
+    <div class="auth-panel">
+
+      <div class="auth-card">
+
+        <div class="auth-tabs">
+
+          <button
+            type="button"
+            class="auth-tab active"
+            id="login-tab"
+          >
+            Log in
+          </button>
+
+          <button
+            type="button"
+            class="auth-tab"
+            id="register-tab"
+          >
+            Create account
+          </button>
+
+        </div>
+
+
+        <!-- LOGIN -->
+
+        <form
+          id="login-form"
+          class="auth-form"
+        >
+
+          <p class="eyebrow">
+            WELCOME BACK
+          </p>
+
+          <h2>
+            Continue creating.
+          </h2>
+
+          <p class="auth-intro">
+            Log in to open your private
+            Luma workspace.
+          </p>
+
+
+          <label for="login-email">
+            Email address
+          </label>
+
+          <input
+            id="login-email"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="you@example.com"
+          >
+
+
+          <label for="login-password">
+            Password
+          </label>
+
+          <div class="password-wrap">
+
+            <input
+              id="login-password"
+              type="password"
+              autocomplete="current-password"
+              required
+              placeholder="Enter your password"
+            >
+
+            <button
+              type="button"
+              class="password-toggle"
+              data-target="login-password"
+            >
+              Show
+            </button>
+
+          </div>
+
+
+          <p
+            class="auth-message"
+            id="login-message"
+            role="alert"
+          ></p>
+
+
+          <button
+            class="auth-submit"
+            type="submit"
+          >
+            <span>Log in</span>
+            <span>→</span>
+          </button>
+
+
+          <p class="auth-switch">
+            New to Luma?
+
+            <button
+              type="button"
+              data-show-register
+            >
+              Create an account
+            </button>
+          </p>
+
+        </form>
+
+
+        <!-- REGISTER -->
+
+        <form
+          id="register-form"
+          class="auth-form hidden"
+        >
+
+          <p class="eyebrow">
+            START CREATING
+          </p>
+
+          <h2>
+            Create your account.
+          </h2>
+
+          <p class="auth-intro">
+            Your drafts, history and preferences
+            will be private to you.
+          </p>
+
+
+          <label for="register-name">
+            Full name
+          </label>
+
+          <input
+            id="register-name"
+            type="text"
+            autocomplete="name"
+            required
+            minlength="2"
+            maxlength="80"
+            placeholder="Your full name"
+          >
+
+
+          <label for="register-email">
+            Email address
+          </label>
+
+          <input
+            id="register-email"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="you@example.com"
+          >
+
+
+          <label for="register-password">
+            Password
+          </label>
+
+          <div class="password-wrap">
+
+            <input
+              id="register-password"
+              type="password"
+              autocomplete="new-password"
+              required
+              minlength="8"
+              maxlength="128"
+              placeholder="At least 8 characters"
+            >
+
+            <button
+              type="button"
+              class="password-toggle"
+              data-target="register-password"
+            >
+              Show
+            </button>
+
+          </div>
+
+
+          <label for="register-confirm">
+            Confirm password
+          </label>
+
+          <div class="password-wrap">
+
+            <input
+              id="register-confirm"
+              type="password"
+              autocomplete="new-password"
+              required
+              minlength="8"
+              maxlength="128"
+              placeholder="Repeat your password"
+            >
+
+            <button
+              type="button"
+              class="password-toggle"
+              data-target="register-confirm"
+            >
+              Show
+            </button>
+
+          </div>
+
+
+          <p
+            class="auth-message"
+            id="register-message"
+            role="alert"
+          ></p>
+
+
+          <button
+            class="auth-submit"
+            type="submit"
+          >
+            <span>Create account</span>
+            <span>→</span>
+          </button>
+
+
+          <p class="auth-switch">
+            Already have an account?
+
+            <button
+              type="button"
+              data-show-login
+            >
+              Log in
+            </button>
+          </p>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================
+       LOGGED IN APP
+  ========================================== -->
+
+  <div
+    class="app-shell hidden"
+    id="app-shell"
+  >
+
+    <!-- TOP NAV -->
+
+    <header class="top-nav">
+
+      <div class="nav-inner">
+
+        <button
+          class="brand-button"
+          type="button"
+          data-go-create
+        >
+
+          <span class="brand-mark">
+            L
+          </span>
+
+          <span class="brand-text">
+            <strong>Luma</strong>
+            <small>AI Content Studio</small>
+          </span>
+
+        </button>
+
+
+        <nav
+          class="nav-menu"
+          aria-label="Main navigation"
+        >
+
+          <button
+            class="nav-item active"
+            data-view="create"
+            type="button"
+          >
+            <span>✦</span>
+            Create
+          </button>
+
+          <button
+            class="nav-item"
+            data-view="history"
+            type="button"
+          >
+            History
+          </button>
+
+          <button
+            class="nav-item"
+            data-view="saved"
+            type="button"
+          >
+            Saved
+          </button>
+
+          <button
+            class="nav-item"
+            data-view="settings"
+            type="button"
+          >
+            Settings
+          </button>
+
+        </nav>
+
+
+        <div class="nav-profile">
+
+          <div class="ai-status">
+            <span></span>
+            AI ready
+          </div>
+
+
+          <button
+            class="user-menu-button"
+            id="user-menu-button"
+            type="button"
+          >
+
+            <span
+              class="profile-avatar"
+              id="profile-avatar"
+            >
+              U
+            </span>
+
+            <span
+              class="user-name"
+              id="user-name"
+            >
+              User
+            </span>
+
+            <span>⌄</span>
+
+          </button>
+
+
+          <div
+            class="user-menu hidden"
+            id="user-menu"
+          >
+
+            <p id="user-email"></p>
+
+            <button
+              id="logout-btn"
+              type="button"
+            >
+              Log out
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <main class="main-content">
+
+      <!-- =====================================
+           CREATE
+      ====================================== -->
+
+      <section
+        class="view active-view"
+        id="create-view"
+        data-view-panel="create"
+      >
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+          <div class="hero-glow glow-one"></div>
+          <div class="hero-glow glow-two"></div>
+
+
+          <div class="hero-copy">
+
+            <div class="hero-badge">
+              <span>✦</span>
+              YOUR AI WRITING STUDIO
+            </div>
+
+            <h1>
+              Start with an idea.
+              <span>Luma helps shape it.</span>
+            </h1>
+
+            <p>
+              Create thoughtful posts, emails,
+              captions, product copy and blog
+              content in a workspace designed
+              to keep writing simple.
+            </p>
+
+          </div>
+
+
+          <div class="hero-decoration">
+
+            <div class="mini-paper paper-one">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="mini-paper paper-two">
+              <strong>✦</strong>
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- CREATE WORKSPACE -->
+
+        <section class="workspace">
+
+          <!-- COMPOSER -->
+
+          <div class="composer">
+
+            <div class="section-heading">
+
+              <div>
+                <span class="step-label">
+                  01 · CREATE
+                </span>
+
+                <h2>
+                  What are we writing?
+                </h2>
+              </div>
+
+              <span class="section-spark">
+                ✦
+              </span>
+
+            </div>
+
+
+            <form id="generator-form">
+
+              <!-- CONTENT TYPE -->
+
+              <div class="form-group">
+
+                <label>
+                  Choose a format
+                </label>
+
+                <div class="option-grid">
+
+                  <button
+                    type="button"
+                    class="choice-btn active"
+                    data-group="contentType"
+                    data-value="LinkedIn Post"
+                  >
+                    <span class="choice-icon">
+                      in
+                    </span>
+
+                    <strong>
+                      LinkedIn
+                    </strong>
+                  </button>
+
+
+                  <button
+                    type="button"
+                    class="choice-btn"
+                    data-group="contentType"
+                    data-value="Email"
+                  >
+                    <span class="choice-icon">
+                      ✉
+                    </span>
+
+                    <strong>
+                      Email
+                    </strong>
+                  </button>
+
+
+                  <button
+                    type="button"
+                    class="choice-btn"
+                    data-group="contentType"
+                    data-value="Blog Section"
+                  >
+                    <span class="choice-icon">
+                      ¶
+                    </span>
+
+                    <strong>
+                      Blog
+                    </strong>
+                  </button>
+
+
+                  <button
+                    type="button"
+                    class="choice-btn"
+                    data-group="contentType"
+                    data-value="Product Description"
+                  >
+                    <span class="choice-icon">
+                      ◇
+                    </span>
+
+                    <strong>
+                      Product
+                    </strong>
+                  </button>
+
+
+                  <button
+                    type="button"
+                    class="choice-btn"
+                    data-group="contentType"
+                    data-value="Caption"
+                  >
+                    <span class="choice-icon">
+                      ◎
+                    </span>
+
+                    <strong>
+                      Caption
+                    </strong>
+                  </button>
+
+                </div>
+
+              </div>
+
+
+              <!-- PROMPT -->
+
+              <div class="form-group">
+
+                <div class="label-row">
+
+                  <label for="topic">
+                    Describe your idea
+                  </label>
+
+                  <span id="character-counter">
+                    0 / 2000
+                  </span>
+
+                </div>
+
+
+                <div class="prompt-box">
+
+                  <textarea
+                    id="topic"
+                    maxlength="2000"
+                    rows="8"
+                    placeholder="Tell Luma what you want to create. Add the important context and key points."
+                  ></textarea>
+
+
+                  <div class="prompt-tip">
+
+                    <span>✦</span>
+
+                    <p>
+                      Add the audience, purpose and
+                      key points for a stronger draft.
+                    </p>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <!-- TONE -->
+
+              <div class="form-group">
+
+                <label>
+                  Set the tone
+                </label>
+
+                <div class="segmented-control">
+
+                  <button
+                    type="button"
+                    class="segment active"
+                    data-group="tone"
+                    data-value="Professional"
+                  >
+                    Professional
+                  </button>
+
+                  <button
+                    type="button"
+                    class="segment"
+                    data-group="tone"
+                    data-value="Friendly"
+                  >
+                    Friendly
+                  </button>
+
+                  <button
+                    type="button"
+                    class="segment"
+                    data-group="tone"
+                    data-value="Casual"
+                  >
+                    Casual
+                  </button>
+
+                  <button
+                    type="button"
+                    class="segment"
+                    data-group="tone"
+                    data-value="Persuasive"
+                  >
+                    Persuasive
+                  </button>
+
+                </div>
+
+              </div>
+
+
+              <!-- LENGTH -->
+
+              <div class="form-group">
+
+                <label>
+                  Choose a length
+                </label>
+
+                <div class="length-control">
+
+                  <button
+                    type="button"
+                    class="length-btn"
+                    data-group="length"
+                    data-value="Short"
+                  >
+                    <strong>Short</strong>
+                    <span>Quick & focused</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="length-btn active"
+                    data-group="length"
+                    data-value="Medium"
+                  >
+                    <strong>Medium</strong>
+                    <span>Balanced</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="length-btn"
+                    data-group="length"
+                    data-value="Long"
+                  >
+                    <strong>Long</strong>
+                    <span>More detailed</span>
+                  </button>
+
+                </div>
+
+              </div>
+
+
+              <div
+                class="form-message"
+                id="form-message"
+                role="alert"
+              ></div>
+
+
+              <button
+                type="submit"
+                class="generate-btn"
+                id="generate-btn"
+              >
+
+                <span class="generate-star">
+                  ✦
+                </span>
+
+                <span class="generate-label">
+                  Generate my draft
+                </span>
+
+                <span class="button-arrow">
+                  →
+                </span>
+
+              </button>
+
+            </form>
+
+          </div>
+
+
+          <!-- EDITOR -->
+
+          <div class="editor-area">
+
+            <div class="editor-topline">
+
+              <div>
+                <span class="step-label">
+                  02 · REFINE
+                </span>
+
+                <h2>
+                  Your draft
+                </h2>
+              </div>
+
+
+              <div
+                class="saved-badge"
+                id="saved-badge"
+              >
+                ♥ Saved
+              </div>
+
+            </div>
+
+
+            <div class="paper">
+
+              <!-- EMPTY -->
+
+              <div
+                class="result-empty"
+                id="result-empty"
+              >
+
+                <div class="empty-stamp">
+                  <span>✦</span>
+                </div>
+
+                <p class="empty-kicker">
+                  READY WHEN YOU ARE
+                </p>
+
+                <h3>
+                  Your writing starts here.
+                </h3>
+
+                <p class="empty-description">
+                  Fill in your idea and Luma
+                  will create an editable first
+                  draft right on this page.
+                </p>
+
+                <div class="paper-lines">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+              </div>
+
+
+              <!-- LOADING -->
+
+              <div
+                class="result-loading hidden"
+                id="result-loading"
+              >
+
+                <div class="loading-symbol">
+                  <span>✦</span>
+                </div>
+
+                <h3>
+                  Luma is writing...
+                </h3>
+
+                <p>
+                  Turning your instructions into
+                  a polished first draft.
+                </p>
+
+              </div>
+
+
+              <!-- RESULT -->
+
+              <div
+                class="result-content hidden"
+                id="result-content"
+              >
+
+                <div class="result-meta">
+
+                  <span id="result-type">
+                    LinkedIn Post
+                  </span>
+
+                  <i></i>
+
+                  <span id="result-tone">
+                    Professional
+                  </span>
+
+                  <i></i>
+
+                  <span id="result-length">
+                    Medium
+                  </span>
+
+                </div>
+
+
+                <textarea
+                  id="result-editor"
+                  aria-label="Generated content editor"
+                  spellcheck="true"
+                ></textarea>
+
+
+                <div class="editor-footer">
+
+                  <span id="word-count">
+                    0 words
+                  </span>
+
+                  <span id="save-status">
+                    Edit your draft anytime
+                  </span>
+
+                </div>
+
+
+                <div class="result-actions">
+
+                  <button
+                    type="button"
+                    class="paper-action"
+                    id="copy-btn"
+                  >
+                    Copy
+                  </button>
+
+                  <button
+                    type="button"
+                    class="paper-action"
+                    id="regenerate-btn"
+                  >
+                    ↻ Regenerate
+                  </button>
+
+                  <button
+                    type="button"
+                    class="paper-action"
+                    id="export-btn"
+                  >
+                    ↓ Export
+                  </button>
+
+                  <button
+                    type="button"
+                    class="save-btn"
+                    id="save-btn"
+                  >
+                    ♡ Save
+                  </button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+      </section>
+
+
+      <!-- =====================================
+           HISTORY
+      ====================================== -->
+
+      <section
+        class="view"
+        id="history-view"
+        data-view-panel="history"
+      >
+
+        <header class="collection-header">
+
+          <div>
+
+            <span class="collection-label">
+              YOUR LIBRARY
+            </span>
+
+            <h1>
+              Generation history
+            </h1>
+
+            <p>
+              Revisit previous ideas, reopen drafts,
+              or clear the ones you no longer need.
+            </p>
+
+          </div>
+
+
+          <button
+            type="button"
+            class="outline-danger-btn"
+            id="clear-history-btn"
+          >
+            Clear history
+          </button>
+
+        </header>
+
+
+        <div
+          class="collection-empty hidden"
+          id="history-empty"
+        >
+
+          <div class="collection-icon">
+            ◷
+          </div>
+
+          <h3>
+            Your history is empty.
+          </h3>
+
+          <p>
+            Once you generate something,
+            you'll find it here.
+          </p>
+
+          <button
+            type="button"
+            class="go-create-btn"
+            data-go-create
+          >
+            Create your first draft
+          </button>
+
+        </div>
+
+
+        <div
+          class="library-grid"
+          id="history-grid"
+        ></div>
+
+      </section>
+
+
+      <!-- =====================================
+           SAVED
+      ====================================== -->
+
+      <section
+        class="view"
+        id="saved-view"
+        data-view-panel="saved"
+      >
+
+        <header class="collection-header">
+
+          <div>
+
+            <span class="collection-label">
+              FAVORITES
+            </span>
+
+            <h1>
+              Saved drafts
+            </h1>
+
+            <p>
+              A home for the writing
+              you want to keep.
+            </p>
+
+          </div>
+
+        </header>
+
+
+        <div
+          class="collection-empty hidden"
+          id="saved-empty"
+        >
+
+          <div class="collection-icon">
+            ♡
+          </div>
+
+          <h3>
+            Nothing saved yet.
+          </h3>
+
+          <p>
+            Save a generation you love
+            and it will appear here.
+          </p>
+
+          <button
+            type="button"
+            class="go-create-btn"
+            data-go-create
+          >
+            Start creating
+          </button>
+
+        </div>
+
+
+        <div
+          class="library-grid"
+          id="saved-grid"
+        ></div>
+
+      </section>
+
+
+      <!-- =====================================
+           SETTINGS
+      ====================================== -->
+
+      <section
+        class="view"
+        id="settings-view"
+        data-view-panel="settings"
+      >
+
+        <header class="collection-header">
+
+          <div>
+
+            <span class="collection-label">
+              PERSONALIZE
+            </span>
+
+            <h1>
+              Workspace settings
+            </h1>
+
+            <p>
+              Set your favorite defaults
+              so Luma starts the way you like.
+            </p>
+
+          </div>
+
+        </header>
+
+
+        <div class="settings-layout">
+
+          <article class="settings-card">
+
+            <div class="settings-card-top">
+
+              <div class="settings-icon">
+                ✦
+              </div>
+
+              <div>
+
+                <h3>
+                  Writing preferences
+                </h3>
+
+                <p>
+                  Your default starting options.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <label
+              for="default-tone"
+              class="settings-label"
+            >
+              Default tone
+            </label>
+
+            <select id="default-tone">
+              <option>Professional</option>
+              <option>Friendly</option>
+              <option>Casual</option>
+              <option>Persuasive</option>
+            </select>
+
+
+            <label
+              for="default-length"
+              class="settings-label"
+            >
+              Default length
+            </label>
+
+            <select id="default-length">
+              <option>Short</option>
+              <option selected>Medium</option>
+              <option>Long</option>
+            </select>
+
+
+            <button
+              type="button"
+              class="settings-save-btn"
+              id="settings-save-btn"
+            >
+              Save preferences
+            </button>
+
+          </article>
+
+
+          <article class="settings-card luma-about">
+
+            <div class="large-luma-mark">
+              L
+            </div>
+
+            <span class="collection-label">
+              ABOUT THE WORKSPACE
+            </span>
+
+            <h3>
+              Luma
+            </h3>
+
+            <p>
+              An AI content workspace for creating,
+              editing, saving and exporting
+              polished drafts.
+            </p>
+
+
+            <div class="about-details">
+
+              <div>
+                <span>AI</span>
+                <strong>Google Gemini</strong>
+              </div>
+
+              <div>
+                <span>Storage</span>
+                <strong>MongoDB Atlas</strong>
+              </div>
+
+              <div>
+                <span>Account</span>
+
+                <strong id="settings-account-name">
+                  Your private workspace
+                </strong>
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+
+  <!-- TOAST -->
+
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+
+  <!-- CLEAR HISTORY MODAL -->
+
+  <div
+    class="modal-backdrop hidden"
+    id="modal-backdrop"
+  >
+
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+
+      <div class="modal-icon">
+        !
+      </div>
+
+      <h3 id="modal-title">
+        Clear your history?
+      </h3>
+
+      <p id="modal-message">
+        This will permanently remove
+        your generation history.
+      </p>
+
+
+      <div class="modal-actions">
+
+        <button
+          type="button"
+          class="modal-cancel"
+          id="modal-cancel"
+        >
+          Keep history
+        </button>
+
+        <button
+          type="button"
+          class="modal-confirm"
+          id="modal-confirm"
+        >
+          Clear history
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
